@@ -1,0 +1,6 @@
+{
+  "name": "LifeSpace",
+  "description": "Plan Your Day. Organize Your Mind. Achieve More. Offline-first productivity app for tasks, notes, calendar, habits, recordings, and files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

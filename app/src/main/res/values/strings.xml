@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LifeSpace</string>
+    <string name="widget_name">LifeSpace Today</string>
+    <string name="widget_description">Today\'s tasks, habits, and quick actions at a glance</string>
+</resources>
